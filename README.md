@@ -1,0 +1,2 @@
+# data-process
+Documentação sobre Processos de Dados, levando em conta Governança de Dados, Engenharia de Dados, Processos e Automação. Aqui temos guias, planos, questionários e outros materiais que podem ajudar profissionais de Dados, Processos e Automação a definirem suas ações a partir de uma perspectiva sistêmica e estrutural, desconsiderando silos, em uma abordagem intersetorial e estratégica. 
